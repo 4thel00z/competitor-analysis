@@ -11,6 +11,10 @@
 
 [Features](#features) · [Quick Start](#quick-start) · [Dashboard](#dashboard) · [Schema](#schema)
 
+<br>
+
+<img src="screenshot.png" alt="Dashboard Screenshot" width="800">
+
 </div>
 
 ---

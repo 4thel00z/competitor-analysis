@@ -1,0 +1,327 @@
+{
+  "competitors": [
+    {
+      "id": 2,
+      "name": "Linear",
+      "url": "https://linear.app",
+      "description": "Issue tracking and project management for software teams",
+      "created_at": "2026-02-02 23:02:23"
+    },
+    {
+      "id": 1,
+      "name": "Notion",
+      "url": "https://notion.so",
+      "description": "All-in-one workspace for notes, docs, and collaboration",
+      "created_at": "2026-02-02 23:02:23"
+    }
+  ],
+  "categories": [
+    {
+      "id": 8,
+      "name": "admin",
+      "description": "Administration and management features"
+    },
+    {
+      "id": 5,
+      "name": "analytics",
+      "description": "Reporting and analytics capabilities"
+    },
+    {
+      "id": 7,
+      "name": "automation",
+      "description": "Workflow automation features"
+    },
+    {
+      "id": 6,
+      "name": "collaboration",
+      "description": "Team and collaboration features"
+    },
+    {
+      "id": 1,
+      "name": "core",
+      "description": "Core product functionality"
+    },
+    {
+      "id": 2,
+      "name": "integration",
+      "description": "Third-party integrations and APIs"
+    },
+    {
+      "id": 9,
+      "name": "other",
+      "description": "Uncategorized features"
+    },
+    {
+      "id": 4,
+      "name": "security",
+      "description": "Security and compliance features"
+    },
+    {
+      "id": 3,
+      "name": "ui-ux",
+      "description": "User interface and experience features"
+    }
+  ],
+  "features": [
+    {
+      "id": 19,
+      "feature_name": "Analytics Dashboard",
+      "description": "Velocity, burndown, cycle time metrics",
+      "complexity": "complex",
+      "estimated_hours_min": 32,
+      "estimated_hours_max": 48,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "analytics"
+    },
+    {
+      "id": 17,
+      "feature_name": "Automated Workflows",
+      "description": "Auto-assign, auto-close, status transitions",
+      "complexity": "medium",
+      "estimated_hours_min": 20,
+      "estimated_hours_max": 32,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "automation"
+    },
+    {
+      "id": 11,
+      "feature_name": "Issue Tracking",
+      "description": "Create, assign, and track issues with custom fields",
+      "complexity": "complex",
+      "estimated_hours_min": 40,
+      "estimated_hours_max": 60,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "core"
+    },
+    {
+      "id": 20,
+      "feature_name": "Offline Support",
+      "description": "Work offline with sync when connected",
+      "complexity": "complex",
+      "estimated_hours_min": 40,
+      "estimated_hours_max": 60,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "core"
+    },
+    {
+      "id": 13,
+      "feature_name": "Cycles & Roadmaps",
+      "description": "Sprint planning and long-term roadmap views",
+      "complexity": "complex",
+      "estimated_hours_min": 32,
+      "estimated_hours_max": 48,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "core"
+    },
+    {
+      "id": 18,
+      "feature_name": "Project Views",
+      "description": "Board, list, and timeline views",
+      "complexity": "medium",
+      "estimated_hours_min": 24,
+      "estimated_hours_max": 36,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "core"
+    },
+    {
+      "id": 14,
+      "feature_name": "GitHub Integration",
+      "description": "Sync issues with PRs and commits",
+      "complexity": "medium",
+      "estimated_hours_min": 20,
+      "estimated_hours_max": 32,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "integration"
+    },
+    {
+      "id": 15,
+      "feature_name": "Slack Integration",
+      "description": "Create issues from Slack, notifications",
+      "complexity": "medium",
+      "estimated_hours_min": 16,
+      "estimated_hours_max": 24,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "integration"
+    },
+    {
+      "id": 12,
+      "feature_name": "Keyboard-first Design",
+      "description": "Full keyboard navigation and shortcuts",
+      "complexity": "medium",
+      "estimated_hours_min": 16,
+      "estimated_hours_max": 24,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "ui-ux"
+    },
+    {
+      "id": 16,
+      "feature_name": "Command Palette",
+      "description": "Cmd+K quick actions",
+      "complexity": "simple",
+      "estimated_hours_min": 8,
+      "estimated_hours_max": 12,
+      "source_url": "https://linear.app",
+      "notes": null,
+      "competitor_name": "Linear",
+      "competitor_url": "https://linear.app",
+      "category": "ui-ux"
+    },
+    {
+      "id": 2,
+      "feature_name": "Real-time Collaboration",
+      "description": "Multiple users editing simultaneously with presence indicators",
+      "complexity": "complex",
+      "estimated_hours_min": 48,
+      "estimated_hours_max": 72,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "collaboration"
+    },
+    {
+      "id": 7,
+      "feature_name": "Comments & Mentions",
+      "description": "Inline comments and @mentions for collaboration",
+      "complexity": "medium",
+      "estimated_hours_min": 12,
+      "estimated_hours_max": 20,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "collaboration"
+    },
+    {
+      "id": 1,
+      "feature_name": "Block-based Editor",
+      "description": "Drag-and-drop content blocks with rich formatting",
+      "complexity": "complex",
+      "estimated_hours_min": 60,
+      "estimated_hours_max": 80,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "core"
+    },
+    {
+      "id": 3,
+      "feature_name": "Database Views",
+      "description": "Table, board, calendar, gallery, and list views for data",
+      "complexity": "complex",
+      "estimated_hours_min": 40,
+      "estimated_hours_max": 60,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "core"
+    },
+    {
+      "id": 4,
+      "feature_name": "Templates Gallery",
+      "description": "Pre-built templates for various use cases",
+      "complexity": "medium",
+      "estimated_hours_min": 16,
+      "estimated_hours_max": 24,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "core"
+    },
+    {
+      "id": 6,
+      "feature_name": "Page Nesting",
+      "description": "Infinite hierarchy of pages and subpages",
+      "complexity": "medium",
+      "estimated_hours_min": 16,
+      "estimated_hours_max": 24,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "core"
+    },
+    {
+      "id": 9,
+      "feature_name": "Import/Export",
+      "description": "Import from various formats, export to Markdown/PDF",
+      "complexity": "medium",
+      "estimated_hours_min": 16,
+      "estimated_hours_max": 24,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "core"
+    },
+    {
+      "id": 8,
+      "feature_name": "API Access",
+      "description": "REST API for integrations",
+      "complexity": "complex",
+      "estimated_hours_min": 32,
+      "estimated_hours_max": 48,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "integration"
+    },
+    {
+      "id": 10,
+      "feature_name": "SSO/SAML",
+      "description": "Enterprise single sign-on",
+      "complexity": "complex",
+      "estimated_hours_min": 40,
+      "estimated_hours_max": 60,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "security"
+    },
+    {
+      "id": 5,
+      "feature_name": "Slash Commands",
+      "description": "Quick actions via / menu",
+      "complexity": "medium",
+      "estimated_hours_min": 12,
+      "estimated_hours_max": 20,
+      "source_url": "https://notion.so",
+      "notes": null,
+      "competitor_name": "Notion",
+      "competitor_url": "https://notion.so",
+      "category": "ui-ux"
+    }
+  ]
+}
